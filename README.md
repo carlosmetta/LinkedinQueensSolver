@@ -2,7 +2,7 @@
 
 Solve LinkedIn's daily **Queens** puzzle straight from a screenshot.
 
-The app reads the board image, figures out the colored regions with K-means clustering, and then solves the puzzle exactly as a binary integer program with [PuLP](https://coin-or.github.io/pulp/). It's wrapped in a small [Streamlit](https://city-morphology.streamlit.app/) interface so you can try one of the bundled examples or upload your own board.
+The app reads the board image, figures out the colored regions with K-means clustering, and then solves the puzzle exactly as a binary integer program with [PuLP](https://coin-or.github.io/pulp/). It's wrapped in a small [Streamlit](https://linkedinqueenapplver-bbrlfdludjckbuaanmbghj.streamlit.app/) interface so you can try one of the bundled examples or upload your own board.
 
 ---
 
